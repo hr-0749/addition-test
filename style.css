@@ -1,0 +1,92 @@
+body {
+  font-family: sans-serif;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #eeeeee;
+}
+
+.screen {
+  text-align: center;
+}
+
+h1 {
+  font-size: 48px;
+  margin-bottom: 30px;
+}
+
+#question {
+  font-size: 72px;
+  margin-bottom: 30px;
+}
+
+input {
+  font-size: 28px;
+  padding: 10px;
+  width: 240px;
+  text-align: center;
+}
+
+select {
+  display: block;
+  margin: 20px auto 0;
+  font-size: 20px;
+  padding: 8px;
+}
+
+button {
+  display: block;
+  margin: 30px auto;
+  padding: 12px 40px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+#progressText {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+#progressBarWrap {
+  width: 360px;
+  height: 24px;
+  border: 2px solid #666666;
+  margin: 0 auto 40px;
+}
+
+#progressBar {
+  height: 100%;
+  width: 0%;
+  background-color: #a8cf45;
+}
+
+#circleProgressWrap {
+  width: 160px;
+  height: 160px;
+  margin: 0 auto 30px;
+}
+
+#circleProgress {
+  width: 160px;
+  height: 160px;
+  transform: rotate(-90deg);
+}
+
+#circleBg,
+#circleFg {
+  fill: none;
+  stroke-width: 14;
+  stroke-linecap: butt;
+}
+
+#circleBg {
+  stroke: #666666;
+}
+
+#circleFg {
+  stroke: #a8cf45;
+  stroke-dasharray: 282.743;
+  stroke-dashoffset: 282.743;
+}
